@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CV Textil - Venta mayorista de telas online con precio de fábrica. Tela Wafler y Franela Reactiva. Entregas en Lima y envíos a todo el Perú.">
+<meta name="keywords" content="telas mayorista, telas online Peru, tela wafler, franela reactiva, telas gamarra, venta telas por mayor">
+<title>CV Textil | Venta Mayorista de Telas Online · Precio de Fábrica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #1a2332;
+  --navy-mid: #243044;
+  --navy-light: #2d3f56;
+  --slate: #4a5e78;
+  --slate-light: #6b7f96;
+  --silver: #a8b5c4;
+  --off-white: #f5f3ef;
+  --white: #ffffff;
+  --gold: #c9a84c;
+  --gold-light: #e8d08a;
+  --gold-dim: #8a6f2e;
+  --bg: #0e1520;
+  --text-muted: #8a9bb0;
+  --border: rgba(201,168,76,0.18);
+  --border-light: rgba(255,255,255,0.08);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  background: var(--bg);
+  color: var(--off-white);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+.serif { font-family: 'Cormorant Garamond', serif; }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--gold-dim); border-radius: 2px; }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 1.2rem 5vw;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: background 0.4s, backdrop-filter 0.4s;
+}
+nav.scrolled {
+  background: rgba(14,21,32,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 0.5px solid var(--border);
+}
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem; font-weight: 500;
+  letter-spacing: 0.04em; color: var(--white);
+  text-decoration: none;
+}
+.nav-logo span { color: var(--gold); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a {
+  font-size: 0.82rem; font-weight: 400; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--silver); text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-cta {
+  display: flex; align-items: center; gap: 0.5rem;
+  padding: 0.55rem 1.3rem;
+  background: var(--gold); color: var(--navy) !important;
+  border-radius: 2px; font-size: 0.78rem !important;
+  font-weight: 600 !important; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none;
+  transition: background 0.2s, transform 0.2s !important;
+}
+.nav-cta:hover { background: var(--gold-light); transform: translateY(-1px) !important; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.hamburger span { display: block; width: 22px; height: 1.5px; background: var(--silver); transition: 0.3s; }
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+  padding: 8rem 5vw 5rem;
+}
+.hero-bg {
+  position: absolute; inset: 0; z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 60% 40%, rgba(201,168,76,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 10% 80%, rgba(26,35,50,0.9) 0%, transparent 50%),
+    linear-gradient(135deg, #0e1520 0%, #1a2332 50%, #0e1520 100%);
+}
+.hero-pattern {
+  position: absolute; inset: 0; z-index: 0; opacity: 0.04;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(201,168,76,0.8) 39px, rgba(201,168,76,0.8) 40px),
+    repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(201,168,76,0.8) 39px, rgba(201,168,76,0.8) 40px);
+}
+.hero-content { position: relative; z-index: 1; max-width: 680px; }
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 0.7rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--gold);
+}
+.hero-eyebrow::before {
+  content: ''; display: block; width: 28px; height: 1px; background: var(--gold);
+}
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.8rem, 5.5vw, 4.2rem);
+  font-weight: 300; line-height: 1.12;
+  color: var(--white); margin-bottom: 1.5rem;
+  letter-spacing: -0.01em;
+}
+.hero-title em { font-style: italic; color: var(--gold); }
+.hero-subtitle {
+  font-size: 1.05rem; color: var(--silver); line-height: 1.7;
+  margin-bottom: 2.5rem; font-weight: 300; max-width: 540px;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  padding: 0.9rem 2rem;
+  background: var(--gold); color: var(--navy);
+  font-size: 0.83rem; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none;
+  border-radius: 2px; transition: all 0.25s;
+  border: none; cursor: pointer;
+}
+.btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.25); }
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  padding: 0.9rem 2rem;
+  background: transparent; color: var(--off-white);
+  font-size: 0.83rem; font-weight: 400; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none;
+  border-radius: 2px; border: 0.5px solid rgba(255,255,255,0.25);
+  transition: all 0.25s; cursor: pointer;
+}
+.btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+.hero-stats {
+  display: flex; gap: 2.5rem; padding-top: 2rem;
+  border-top: 0.5px solid var(--border);
+}
+.stat-item { }
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem; font-weight: 300; color: var(--gold);
+  line-height: 1;
+}
+.stat-label { font-size: 0.75rem; color: var(--text-muted); letter-spacing: 0.06em; margin-top: 0.2rem; }
+.hero-visual {
+  position: absolute; right: 0; top: 0; bottom: 0;
+  width: 45%; z-index: 0;
+  background: linear-gradient(to left, rgba(14,21,32,0), transparent);
+}
+.fabric-grid {
+  position: absolute; right: 5vw; top: 50%; transform: translateY(-50%);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  width: 320px; opacity: 0.65; z-index: 0;
+}
+.fabric-swatch {
+  border-radius: 4px; border: 0.5px solid var(--border);
+  aspect-ratio: 3/4; position: relative; overflow: hidden;
+  transition: transform 0.4s, opacity 0.4s;
+}
+.fabric-swatch:hover { transform: scale(1.03); opacity: 0.9; }
+.swatch-1 { background: linear-gradient(135deg, #2d4a6b 0%, #1a3350 50%, #243d5e 100%); }
+.swatch-2 { background: linear-gradient(135deg, #3d2d1a 0%, #5a4020 50%, #4a3015 100%); margin-top: 2rem; }
+.swatch-3 { background: linear-gradient(135deg, #1a3320 0%, #2d4d35 50%, #1e3a26 100%); margin-top: -2rem; }
+.swatch-4 { background: linear-gradient(135deg, #3a2440 0%, #4d3358 50%, #2d1a33 100%); }
+.swatch-label {
+  position: absolute; bottom: 0.7rem; left: 0.7rem; right: 0.7rem;
+  font-size: 0.65rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: rgba(255,255,255,0.6);
+}
+.texture-overlay {
+  position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(
+    0deg, transparent, transparent 2px,
+    rgba(255,255,255,0.03) 2px, rgba(255,255,255,0.03) 3px
+  );
+}
+
+/* ── MARQUEE ── */
+.marquee-bar {
+  border-top: 0.5px solid var(--border);
+  border-bottom: 0.5px solid var(--border);
+  background: rgba(201,168,76,0.04);
+  padding: 0.9rem 0;
+  overflow: hidden; white-space: nowrap;
+}
+.marquee-inner {
+  display: inline-flex; gap: 3rem; animation: marquee 24s linear infinite;
+}
+.marquee-inner span {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--gold); opacity: 0.8;
+}
+.marquee-inner .dot { color: var(--gold-dim); }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ── SECTION COMMON ── */
+section { padding: 6rem 5vw; }
+.section-label {
+  display: inline-flex; align-items: center; gap: 0.7rem;
+  font-size: 0.7rem; font-weight: 500; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 1.2rem;
+}
+.section-label::before {
+  content: ''; display: block; width: 20px; height: 1px; background: var(--gold);
+}
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 300; color: var(--white); line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.section-title em { color: var(--gold); font-style: italic; }
+.section-lead {
+  font-size: 1rem; color: var(--silver); max-width: 520px;
+  line-height: 1.8; font-weight: 300;
+}
+
+/* ── BENEFICIOS ── */
+#beneficios { background: linear-gradient(180deg, var(--bg) 0%, #111927 100%); }
+.benefits-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5px; margin-top: 4rem;
+  border: 0.5px solid var(--border);
+  border-radius: 4px; overflow: hidden;
+}
+.benefit-card {
+  padding: 2.5rem 2rem;
+  background: rgba(26,35,50,0.5);
+  border: 0.5px solid var(--border);
+  transition: background 0.3s;
+  position: relative; overflow: hidden;
+}
+.benefit-card::after {
+  content: ''; position: absolute;
+  bottom: 0; left: 2rem; right: 2rem; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0; transition: opacity 0.3s;
+}
+.benefit-card:hover { background: rgba(36,48,68,0.7); }
+.benefit-card:hover::after { opacity: 0.5; }
+.benefit-icon {
+  width: 44px; height: 44px; margin-bottom: 1.5rem;
+  border: 0.5px solid var(--border); border-radius: 2px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold);
+}
+.benefit-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem; font-weight: 400; color: var(--white);
+  margin-bottom: 0.6rem;
+}
+.benefit-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.7; }
+
+/* ── PRODUCTOS ── */
+#productos { background: #111927; }
+.products-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 4rem; }
+.product-card {
+  position: relative; overflow: hidden;
+  background: var(--navy); padding: 3.5rem 3rem;
+  transition: background 0.3s;
+}
+.product-card:hover { background: var(--navy-mid); }
+.product-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 6rem; font-weight: 300; line-height: 1;
+  color: rgba(201,168,76,0.08); position: absolute;
+  top: 1.5rem; right: 2rem; letter-spacing: -0.04em;
+  pointer-events: none;
+}
+.product-tag {
+  display: inline-block; padding: 0.3rem 0.8rem;
+  background: rgba(201,168,76,0.1); color: var(--gold);
+  font-size: 0.68rem; font-weight: 500; letter-spacing: 0.15em;
+  text-transform: uppercase; border-radius: 1px;
+  border: 0.5px solid rgba(201,168,76,0.25); margin-bottom: 1.5rem;
+}
+.product-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem; font-weight: 300; color: var(--white);
+  line-height: 1.15; margin-bottom: 1.2rem;
+}
+.product-desc { font-size: 0.9rem; color: var(--silver); line-height: 1.8; margin-bottom: 2rem; }
+.product-specs { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem; }
+.spec-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0.6rem 0; border-bottom: 0.5px solid var(--border-light);
+  font-size: 0.83rem;
+}
+.spec-label { color: var(--text-muted); letter-spacing: 0.04em; }
+.spec-value { color: var(--off-white); font-weight: 400; }
+.product-colors { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.color-dot {
+  width: 20px; height: 20px; border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,0.15);
+  cursor: default;
+}
+.fabric-preview {
+  height: 6px; border-radius: 1px; margin-bottom: 0.8rem;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(201,168,76,0.4) 0px, rgba(201,168,76,0.4) 1px,
+    transparent 1px, transparent 4px
+  );
+}
+
+/* ── PROCESO SCROLL ── */
+#proceso-scroll {
+  background: var(--bg);
+  padding: 6rem 5vw;
+}
+.scroll-journey {
+  position: relative; margin-top: 4rem;
+}
+.journey-line {
+  position: absolute; left: 2rem; top: 0; bottom: 0; width: 1px;
+  background: linear-gradient(180deg, var(--gold-dim) 0%, var(--gold) 50%, var(--gold-dim) 100%);
+  opacity: 0.3;
+}
+.journey-steps { display: flex; flex-direction: column; gap: 0; }
+.journey-step {
+  display: grid; grid-template-columns: 5rem 1fr; gap: 2rem;
+  padding: 3rem 0; border-bottom: 0.5px solid var(--border-light);
+  opacity: 0.35; transform: translateX(-20px);
+  transition: opacity 0.6s, transform 0.6s;
+}
+.journey-step.visible { opacity: 1; transform: translateX(0); }
+.step-marker {
+  display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
+  position: relative;
+}
+.step-dot {
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 0.5px solid var(--gold); background: var(--bg);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem; font-weight: 400; color: var(--gold);
+  position: relative; z-index: 1; flex-shrink: 0;
+}
+.step-content {}
+.step-tag {
+  font-size: 0.65rem; font-weight: 500; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold); opacity: 0.7;
+  margin-bottom: 0.5rem;
+}
+.step-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem; font-weight: 300; color: var(--white);
+  margin-bottom: 0.8rem;
+}
+.step-desc { font-size: 0.9rem; color: var(--text-muted); line-height: 1.8; max-width: 480px; }
+
+/* ── PROCESO COMPRA ── */
+#proceso {
+  background: linear-gradient(180deg, #111927 0%, var(--bg) 100%);
+}
+.steps-grid {
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  gap: 0; margin-top: 4rem;
+  position: relative;
+}
+.steps-grid::before {
+  content: ''; position: absolute;
+  top: 2rem; left: 10%; right: 10%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-dim), var(--gold), var(--gold-dim), transparent);
+  opacity: 0.3;
+}
+.step-item {
+  padding: 2rem 1.5rem; text-align: center;
+  position: relative;
+}
+.step-number {
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 0.5px solid var(--gold); background: var(--bg);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem; color: var(--gold);
+  margin: 0 auto 1.2rem;
+  position: relative; z-index: 1;
+}
+.step-item-title { font-size: 0.88rem; font-weight: 500; color: var(--off-white); margin-bottom: 0.4rem; }
+.step-item-desc { font-size: 0.78rem; color: var(--text-muted); line-height: 1.6; }
+
+/* ── CONFIANZA ── */
+#confianza { background: var(--navy); }
+.trust-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.trust-badge-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5px; }
+.trust-badge {
+  background: rgba(14,21,32,0.6); padding: 2rem 1.5rem;
+  border: 0.5px solid var(--border);
+  display: flex; flex-direction: column; gap: 0.8rem;
+  transition: background 0.3s;
+}
+.trust-badge:hover { background: rgba(14,21,32,0.9); }
+.trust-icon { color: var(--gold); font-size: 1.4rem; }
+.trust-badge-title { font-size: 0.88rem; font-weight: 500; color: var(--off-white); }
+.trust-badge-desc { font-size: 0.78rem; color: var(--text-muted); line-height: 1.6; }
+.ruc-display {
+  display: inline-flex; align-items: center; gap: 0.8rem;
+  padding: 0.8rem 1.5rem;
+  background: rgba(201,168,76,0.06); border: 0.5px solid var(--border);
+  border-radius: 2px; margin-top: 1.5rem;
+}
+.ruc-label { font-size: 0.68rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); }
+.ruc-number { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--gold); letter-spacing: 0.05em; }
+
+/* ── COBERTURA ── */
+#cobertura { background: var(--bg); }
+.coverage-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 4rem; }
+.coverage-card {
+  padding: 3rem 2.5rem;
+  background: rgba(26,35,50,0.4);
+  border: 0.5px solid var(--border);
+  position: relative; overflow: hidden;
+}
+.coverage-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.4;
+}
+.coverage-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem; font-weight: 300; color: var(--white); margin-bottom: 0.6rem;
+}
+.coverage-desc { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+.coverage-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.coverage-list li {
+  font-size: 0.85rem; color: var(--silver);
+  display: flex; align-items: center; gap: 0.6rem;
+}
+.coverage-list li::before {
+  content: ''; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--gold); flex-shrink: 0;
+}
+
+/* ── CTA FINAL ── */
+#cta-final {
+  background: linear-gradient(135deg, var(--navy) 0%, #0e1520 60%, #1a2332 100%);
+  text-align: center; padding: 8rem 5vw;
+  position: relative; overflow: hidden;
+}
+#cta-final::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 70% 70% at 50% 50%, rgba(201,168,76,0.05) 0%, transparent 70%);
+}
+.cta-content { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; }
+.cta-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 300; color: var(--white); margin-bottom: 1rem;
+}
+.cta-title em { color: var(--gold); font-style: italic; }
+.cta-desc { font-size: 1rem; color: var(--silver); margin-bottom: 2.5rem; }
+.cta-btn {
+  display: inline-flex; align-items: center; gap: 0.8rem;
+  padding: 1.1rem 2.8rem;
+  background: #25d366; color: #000;
+  font-size: 0.9rem; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none;
+  border-radius: 2px; transition: all 0.25s;
+}
+.cta-btn:hover { background: #1ebe5d; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(37,211,102,0.25); }
+.cta-secondary-link {
+  display: block; margin-top: 1.5rem;
+  font-size: 0.8rem; color: var(--text-muted);
+  text-decoration: none; letter-spacing: 0.08em;
+}
+.cta-secondary-link:hover { color: var(--gold); }
+
+/* ── FOOTER ── */
+footer {
+  background: #080d14;
+  padding: 3rem 5vw;
+  border-top: 0.5px solid var(--border);
+}
+.footer-inner {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;
+}
+.footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem; font-weight: 500; color: var(--white);
+}
+.footer-logo span { color: var(--gold); }
+.footer-info { font-size: 0.78rem; color: var(--text-muted); line-height: 1.7; }
+.footer-info a { color: var(--gold); text-decoration: none; }
+.footer-legal { font-size: 0.72rem; color: var(--text-muted); text-align: right; }
+
+/* ── FLOATING WHATSAPP ── */
+.wa-float {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 200;
+  display: flex; align-items: center; gap: 0.8rem;
+  padding: 0.8rem 1.4rem;
+  background: #25d366; color: #000;
+  border-radius: 40px; text-decoration: none;
+  font-size: 0.82rem; font-weight: 600;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+  transition: all 0.3s; letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.wa-float:hover { background: #1ebe5d; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(37,211,102,0.4); }
+.wa-float svg { flex-shrink: 0; }
+.wa-pulse {
+  position: absolute; top: -2px; right: -2px;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: #ff4757;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.6; }
+}
+
+/* ── GOLD DIVIDER ── */
+.gold-divider {
+  width: 60px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 1.5rem 0;
+}
+
+/* ── PEDIDOS SECTION ── */
+#pedidos {
+  background: linear-gradient(180deg, #111927 0%, #0e1520 100%);
+  position: relative; overflow: hidden;
+}
+#pedidos::before {
+  content: ''; position: absolute;
+  top: -1px; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-dim), transparent);
+  opacity: 0.4;
+}
+.pedidos-intro {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 5rem;
+  align-items: center; margin-bottom: 5rem;
+}
+.pedidos-visual {
+  position: relative; display: flex; align-items: center; justify-content: center;
+}
+.pedidos-scale {
+  position: relative; width: 280px; height: 280px;
+}
+.scale-outer {
+  width: 100%; height: 100%; border-radius: 50%;
+  border: 0.5px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 40% 40%, rgba(201,168,76,0.06), transparent 60%);
+  position: relative;
+}
+.scale-inner {
+  width: 65%; height: 65%; border-radius: 50%;
+  border: 0.5px solid rgba(201,168,76,0.25);
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(26,35,50,0.6);
+}
+.scale-core {
+  width: 50%; height: 50%; border-radius: 50%;
+  background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.04));
+  border: 0.5px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+}
+.scale-icon { color: var(--gold); }
+.orbit-tag {
+  position: absolute; padding: 0.35rem 0.8rem;
+  background: rgba(14,21,32,0.9); border: 0.5px solid var(--border);
+  border-radius: 20px; font-size: 0.72rem; font-weight: 500;
+  color: var(--silver); letter-spacing: 0.05em; white-space: nowrap;
+}
+.orbit-tag.small { top: 12%; left: -8%; color: var(--gold); border-color: rgba(201,168,76,0.3); }
+.orbit-tag.large { bottom: 15%; right: -10%; font-size: 0.78rem; color: var(--off-white); }
+.orbit-tag.custom { top: 55%; left: -14%; }
+.pedidos-cards {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
+  margin-top: 3rem;
+}
+.pedido-tier {
+  padding: 2.5rem 2rem; position: relative; overflow: hidden;
+  border: 0.5px solid var(--border);
+  transition: background 0.3s;
+}
+.pedido-tier:hover { background: rgba(36,48,68,0.5); }
+.pedido-tier.featured {
+  background: rgba(201,168,76,0.04);
+  border-color: rgba(201,168,76,0.3);
+}
+.pedido-tier.featured::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.tier-badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px; font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+.tier-badge.small-badge { background: rgba(107,127,150,0.15); color: var(--silver); border: 0.5px solid rgba(107,127,150,0.2); }
+.tier-badge.large-badge { background: rgba(201,168,76,0.12); color: var(--gold); border: 0.5px solid rgba(201,168,76,0.25); }
+.tier-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.7rem; font-weight: 300; color: var(--white);
+  margin-bottom: 0.5rem; line-height: 1.2;
+}
+.tier-subtitle { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.7; }
+.tier-features { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; margin-bottom: 2rem; }
+.tier-features li {
+  font-size: 0.85rem; color: var(--silver);
+  display: flex; align-items: flex-start; gap: 0.6rem; line-height: 1.5;
+}
+.tier-features li .check {
+  width: 16px; height: 16px; flex-shrink: 0; margin-top: 1px;
+  border-radius: 50%; background: rgba(201,168,76,0.12);
+  border: 0.5px solid rgba(201,168,76,0.3);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-size: 9px; font-weight: 700;
+}
+.tier-who {
+  padding: 0.8rem 1rem;
+  background: rgba(14,21,32,0.5); border-radius: 2px;
+  border-left: 2px solid var(--gold-dim);
+  font-size: 0.78rem; color: var(--text-muted); line-height: 1.6;
+}
+.tier-who strong { color: var(--silver); font-weight: 500; }
+.pedidos-bottom {
+  margin-top: 3rem; padding: 2rem 2.5rem;
+  background: rgba(201,168,76,0.04);
+  border: 0.5px solid var(--border);
+  border-radius: 2px;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 1.5rem;
+}
+.pedidos-bottom-text { }
+.pedidos-bottom-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem; font-weight: 300; color: var(--white); margin-bottom: 0.3rem;
+}
+.pedidos-bottom-desc { font-size: 0.85rem; color: var(--text-muted); }
+@media (max-width: 900px) {
+  .pedidos-intro { grid-template-columns: 1fr; gap: 2.5rem; }
+  .pedidos-visual { display: none; }
+  .pedidos-cards { grid-template-columns: 1fr; }
+}
+
+/* ── ANIMACIONES ENTRADA ── */
+.fade-up {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+.fade-up:nth-child(2) { transition-delay: 0.1s; }
+.fade-up:nth-child(3) { transition-delay: 0.2s; }
+.fade-up:nth-child(4) { transition-delay: 0.3s; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .products-layout { grid-template-columns: 1fr; }
+  .steps-grid { grid-template-columns: repeat(3, 1fr); }
+  .trust-layout { grid-template-columns: 1fr; }
+  .coverage-grid { grid-template-columns: 1fr; }
+  .fabric-grid { display: none; }
+  .hero-content { max-width: 100%; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+}
+@media (max-width: 640px) {
+  .steps-grid { grid-template-columns: 1fr 1fr; }
+  .benefits-grid { grid-template-columns: 1fr; }
+  .trust-badge-grid { grid-template-columns: 1fr; }
+  .footer-inner { flex-direction: column; text-align: center; }
+  .footer-legal { text-align: center; }
+  .hero-stats { gap: 1.5rem; }
+  nav { padding: 1rem 4vw; }
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+  display: none; position: fixed; inset: 0; z-index: 99;
+  background: rgba(14,21,32,0.98); backdrop-filter: blur(16px);
+  flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem; font-weight: 300; color: var(--off-white); text-decoration: none;
+  letter-spacing: 0.05em; transition: color 0.2s;
+}
+.mobile-menu a:hover { color: var(--gold); }
+.mobile-close {
+  position: absolute; top: 1.5rem; right: 2rem;
+  background: none; border: none; cursor: pointer;
+  color: var(--silver); font-size: 1.5rem;
+}
+</style>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#beneficios" onclick="toggleMenu()">Beneficios</a>
+  <a href="#productos" onclick="toggleMenu()">Productos</a>
+  <a href="#proceso" onclick="toggleMenu()">Proceso</a>
+  <a href="#confianza" onclick="toggleMenu()">Confianza</a>
+  <a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20sobre%20sus%20telas." target="_blank" onclick="toggleMenu()">Cotizar ahora</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">CV<span>·</span>Textil</a>
+  <ul class="nav-links">
+    <li><a href="#beneficios">Beneficios</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#pedidos">Pedidos</a></li>
+    <li><a href="#proceso">Proceso</a></li>
+    <li><a href="#confianza">Empresa</a></li>
+    <li><a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20sobre%20sus%20telas." target="_blank" class="nav-cta">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Cotizar
+    </a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  
+  <!-- Fabric swatches decoration -->
+  <div class="fabric-grid">
+    <div class="fabric-swatch swatch-1"><div class="texture-overlay"></div><div class="swatch-label">Azul Marino</div></div>
+    <div class="fabric-swatch swatch-2"><div class="texture-overlay"></div><div class="swatch-label">Café Tostado</div></div>
+    <div class="fabric-swatch swatch-3"><div class="texture-overlay"></div><div class="swatch-label">Verde Bosque</div></div>
+    <div class="fabric-swatch swatch-4"><div class="texture-overlay"></div><div class="swatch-label">Morado Profundo</div></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Precio de Fábrica · Venta Mayorista</div>
+    <h1 class="hero-title serif">
+      Telas Premium<br>
+      <em>Directas del Productor</em><br>
+      a Todo el Perú
+    </h1>
+    <p class="hero-subtitle">
+      Ahorra tiempo, evita el tráfico y compra telas de alta calidad desde cualquier lugar del Perú. Sin intermediarios, sin complicaciones.
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20sobre%20sus%20telas." target="_blank" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Solicitar Cotización por WhatsApp
+      </a>
+      <a href="#productos" class="btn-secondary">
+        Ver Catálogo
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num serif">2+</div>
+        <div class="stat-label">Especialidades textiles</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num serif">Lima</div>
+        <div class="stat-label">y todo el Perú</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num serif">24h</div>
+        <div class="stat-label">Respuesta de cotización</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-inner">
+    <span>Tela Wafler</span><span class="dot">·</span>
+    <span>Franela Reactiva 20/1</span><span class="dot">·</span>
+    <span>Precio de Fábrica</span><span class="dot">·</span>
+    <span>Envíos a Provincias</span><span class="dot">·</span>
+    <span>Amplio Stock</span><span class="dot">·</span>
+    <span>Factura y Boleta</span><span class="dot">·</span>
+    <span>Atención Personalizada</span><span class="dot">·</span>
+    <span>Venta Mayorista Online</span><span class="dot">·</span>
+    <!-- Duplicate for seamless loop -->
+    <span>Tela Wafler</span><span class="dot">·</span>
+    <span>Franela Reactiva 20/1</span><span class="dot">·</span>
+    <span>Precio de Fábrica</span><span class="dot">·</span>
+    <span>Envíos a Provincias</span><span class="dot">·</span>
+    <span>Amplio Stock</span><span class="dot">·</span>
+    <span>Factura y Boleta</span><span class="dot">·</span>
+    <span>Atención Personalizada</span><span class="dot">·</span>
+    <span>Venta Mayorista Online</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- BENEFICIOS -->
+<section id="beneficios">
+  <div class="section-label">Por qué elegirnos</div>
+  <h2 class="section-title serif">Ventajas que <em>marcan la diferencia</em></h2>
+  <div class="gold-divider"></div>
+  <p class="section-lead">Comprar telas mayoristas nunca fue tan fácil. Desde tu teléfono o computadora, sin ir a Gamarra.</p>
+  
+  <div class="benefits-grid">
+    <div class="benefit-card fade-up">
+      <div class="benefit-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <div class="benefit-title serif">Precios de Fábrica</div>
+      <p class="benefit-desc">Sin intermediarios. Accede directamente a precios mayoristas competitivos que te permiten maximizar tu margen de ganancia.</p>
+    </div>
+    <div class="benefit-card fade-up">
+      <div class="benefit-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      </div>
+      <div class="benefit-title serif">Compra 100% Online</div>
+      <p class="benefit-desc">Olvídate del tráfico y el calor de Gamarra. Todo el proceso desde la selección hasta el pago, desde la comodidad de tu hogar o negocio.</p>
+    </div>
+    <div class="benefit-card fade-up">
+      <div class="benefit-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.05a19.79 19.79 0 01-3-8.62A2 2 0 012.19 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      </div>
+      <div class="benefit-title serif">Cotización Inmediata</div>
+      <p class="benefit-desc">Respuesta rápida y personalizada por WhatsApp. Nuestro equipo te atiende con los precios exactos según tu volumen de pedido.</p>
+    </div>
+    <div class="benefit-card fade-up">
+      <div class="benefit-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div class="benefit-title serif">Envíos a Todo el Perú</div>
+      <p class="benefit-desc">Cobertura en Lima Metropolitana con entrega a domicilio y envíos express a todas las provincias del país mediante agencias confiables.</p>
+    </div>
+    <div class="benefit-card fade-up">
+      <div class="benefit-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+      </div>
+      <div class="benefit-title serif">Documentación Legal</div>
+      <p class="benefit-desc">Emitimos factura, boleta de venta y guía de remisión. Transparencia total para tu negocio y cumplimiento tributario garantizado.</p>
+    </div>
+    <div class="benefit-card fade-up">
+      <div class="benefit-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <div class="benefit-title serif">Stock y Variedad</div>
+      <p class="benefit-desc">Amplio inventario con la paleta de colores de temporada. Siempre disponible para que tu producción nunca se detenga.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+  <div class="section-label">Nuestros productos</div>
+  <h2 class="section-title serif">Especialidades <em>textiles de calidad</em></h2>
+  <div class="gold-divider"></div>
+
+  <div class="products-layout">
+    <!-- Producto 1 -->
+    <div class="product-card fade-up">
+      <div class="product-num">01</div>
+      <div class="product-tag">Producto Estrella</div>
+      <h3 class="product-name serif">Tela Wafler</h3>
+      <p class="product-desc">
+        Tejido de punto con textura característica en forma de panal, ideal para prendas de temporada. Alta absorbencia, excelente transpirabilidad y durabilidad superior.
+      </p>
+      <div class="fabric-preview"></div>
+      <div class="product-specs">
+        <div class="spec-row">
+          <span class="spec-label">Composición</span>
+          <span class="spec-value">100% Algodón / Mezcla</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Acabado</span>
+          <span class="spec-value">Textura Panal Premium</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Aplicaciones</span>
+          <span class="spec-value">Camisetas, Polos, Sudaderas</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Venta</span>
+          <span class="spec-value">Por kilos / Rollos</span>
+        </div>
+      </div>
+      <div class="product-colors">
+        <div class="color-dot" style="background:#1a2a4a;" title="Azul Marino"></div>
+        <div class="color-dot" style="background:#2d3d1a;" title="Verde Oliva"></div>
+        <div class="color-dot" style="background:#4a1a1a;" title="Granate"></div>
+        <div class="color-dot" style="background:#1a1a1a;" title="Negro"></div>
+        <div class="color-dot" style="background:#e8e0d0;" title="Crema"></div>
+        <div class="color-dot" style="background:#f5f5f5; border-color: rgba(255,255,255,0.4);" title="Blanco"></div>
+        <div class="color-dot" style="background:#6b4a1a;" title="Café"></div>
+        <div class="color-dot" style="background:#3a1a4a;" title="Morado"></div>
+      </div>
+      <a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20cotizar%20Tela%20Wafler.%20Por%20favor%20envíenme%20la%20carta%20de%20colores%20disponibles." target="_blank" class="btn-primary" style="font-size:0.78rem; padding:0.7rem 1.5rem;">
+        Cotizar Tela Wafler
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </a>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="product-card fade-up">
+      <div class="product-num">02</div>
+      <div class="product-tag">Alta Demanda</div>
+      <h3 class="product-name serif">Franela Reactiva 20/1</h3>
+      <p class="product-desc">
+        Tela de punto cepillado con tintura reactiva de alta fijación. Suavidad excepcional, colores vivos y duraderos. La opción favorita para prendas de temporada de invierno.
+      </p>
+      <div class="fabric-preview" style="background: repeating-linear-gradient(90deg,rgba(201,168,76,0.2) 0px,rgba(201,168,76,0.2) 1px,transparent 1px,transparent 3px);"></div>
+      <div class="product-specs">
+        <div class="spec-row">
+          <span class="spec-label">Tipo de tinte</span>
+          <span class="spec-value">Reactivo de alta fijación</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Hilo</span>
+          <span class="spec-value">20/1 — Suavidad superior</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Aplicaciones</span>
+          <span class="spec-value">Buzos, Pijamas, Ropa de abrigo</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Venta</span>
+          <span class="spec-value">Por kilos / Rollos</span>
+        </div>
+      </div>
+      <div class="product-colors">
+        <div class="color-dot" style="background:#8b1a1a;" title="Rojo Intenso"></div>
+        <div class="color-dot" style="background:#1a3a6b;" title="Azul Royal"></div>
+        <div class="color-dot" style="background:#2a4a1a;" title="Verde Botella"></div>
+        <div class="color-dot" style="background:#4a3a1a;" title="Mostaza"></div>
+        <div class="color-dot" style="background:#1a1a1a;" title="Negro"></div>
+        <div class="color-dot" style="background:#6a1a4a;" title="Fucsia"></div>
+        <div class="color-dot" style="background:#e8d0c0;" title="Palo de Rosa"></div>
+        <div class="color-dot" style="background:#c0c8d8;" title="Gris Claro"></div>
+      </div>
+      <a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20cotizar%20Franela%20Reactiva%2020%2F1.%20Por%20favor%20envíenme%20la%20carta%20de%20colores%20disponibles." target="_blank" class="btn-primary" style="font-size:0.78rem; padding:0.7rem 1.5rem;">
+        Cotizar Franela Reactiva
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PEDIDOS GRANDES Y PEQUEÑOS -->
+<section id="pedidos">
+  <div class="pedidos-intro">
+    <div>
+      <div class="section-label">Para todo tipo de cliente</div>
+      <h2 class="section-title serif">Pedidos a tu <em>medida</em>, sin mínimos imposibles</h2>
+      <div class="gold-divider"></div>
+      <p class="section-lead">
+        No importa si recién empiezas o ya tienes una producción consolidada. Atendemos pedidos chicos y grandes con el mismo profesionalismo y precio de fábrica.
+      </p>
+    </div>
+    <div class="pedidos-visual">
+      <div class="pedidos-scale">
+        <div class="scale-outer">
+          <div class="scale-inner">
+            <div class="scale-core">
+              <svg class="scale-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+          </div>
+          <div class="orbit-tag small">Desde 1 kilo</div>
+          <div class="orbit-tag large">Hasta cientos de kilos</div>
+          <div class="orbit-tag custom">100% personalizado</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pedidos-cards">
+    <!-- PEDIDO PEQUEÑO -->
+    <div class="pedido-tier fade-up">
+      <div class="tier-badge small-badge">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+        Pedido Pequeño
+      </div>
+      <h3 class="tier-title serif">Cantidades menores,<br>mismo precio justo</h3>
+      <p class="tier-subtitle">Ideal para emprender, probar colores o complementar tu stock sin comprometer presupuesto.</p>
+      <ul class="tier-features">
+        <li><span class="check">✓</span> Desde cantidades mínimas por kilo</li>
+        <li><span class="check">✓</span> Mismo precio de fábrica sin recargo</li>
+        <li><span class="check">✓</span> Elige 1 o varios colores en un solo pedido</li>
+        <li><span class="check">✓</span> Cotización exacta antes de pagar</li>
+        <li><span class="check">✓</span> Boleta o factura electrónica incluida</li>
+        <li><span class="check">✓</span> Envío a Lima o provincia sin problema</li>
+      </ul>
+      <div class="tier-who">
+        <strong>¿Para quién es esto?</strong> Emprendedores, talleres pequeños, diseñadores independientes, personas que prueban telas por primera vez o complementan su producción.
+      </div>
+    </div>
+
+    <!-- PEDIDO GRANDE -->
+    <div class="pedido-tier featured fade-up">
+      <div class="tier-badge large-badge">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Pedido Grande
+      </div>
+      <h3 class="tier-title serif">Volumen alto,<br>precio aún mejor</h3>
+      <p class="tier-subtitle">Para producciones serias que necesitan stock asegurado, variedad de colores y condiciones especiales.</p>
+      <ul class="tier-features">
+        <li><span class="check">✓</span> Pedidos de varios rollos o cientos de kilos</li>
+        <li><span class="check">✓</span> Precio preferencial por volumen</li>
+        <li><span class="check">✓</span> Reserva de colores exclusivos de temporada</li>
+        <li><span class="check">✓</span> Coordinación personalizada de entrega</li>
+        <li><span class="check">✓</span> Factura electrónica para sustento contable</li>
+        <li><span class="check">✓</span> Atención prioritaria y seguimiento dedicado</li>
+      </ul>
+      <div class="tier-who">
+        <strong>¿Para quién es esto?</strong> Fábricas, confeccionistas, tiendas mayoristas, importadores y empresas con producción regular que requieren abastecimiento constante.
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="pedidos-bottom fade-up">
+    <div class="pedidos-bottom-text">
+      <div class="pedidos-bottom-title serif">¿No sabes cuánto pedir? <em>Te ayudamos a calcular.</em></div>
+      <div class="pedidos-bottom-desc">Cuéntanos qué vas a producir y te orientamos con la cantidad exacta que necesitas. Sin compromiso.</div>
+    </div>
+    <a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20orientaci%C3%B3n%20sobre%20cu%C3%A1nta%20tela%20necesito%20para%20mi%20producci%C3%B3n." target="_blank" class="btn-primary" style="white-space:nowrap; flex-shrink:0;">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Consultar por WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- PROCESO SCROLL / JOURNEY -->
+<section id="proceso-scroll">
+  <div class="section-label">Así funciona</div>
+  <h2 class="section-title serif">Tu pedido de principio <em>a fin</em></h2>
+  <div class="gold-divider"></div>
+  <p class="section-lead">Un proceso simple, transparente y pensado para que comprar telas al por mayor sea tan fácil como enviar un mensaje.</p>
+
+  <div class="scroll-journey">
+    <div class="journey-line"></div>
+    <div class="journey-steps">
+      <div class="journey-step">
+        <div class="step-marker">
+          <div class="step-dot serif">①</div>
+        </div>
+        <div class="step-content">
+          <div class="step-tag">Paso 01</div>
+          <h3 class="step-title serif">Selección de Color</h3>
+          <p class="step-desc">Solicita nuestra carta de colores de temporada por WhatsApp. Conoce todos los tonos disponibles para Tela Wafler y Franela Reactiva antes de decidir.</p>
+        </div>
+      </div>
+
+      <div class="journey-step">
+        <div class="step-marker">
+          <div class="step-dot serif">②</div>
+        </div>
+        <div class="step-content">
+          <div class="step-tag">Paso 02</div>
+          <h3 class="step-title serif">Pedido por WhatsApp</h3>
+          <p class="step-desc">Indica el tipo de tela, los colores y las cantidades que necesitas. Nuestro equipo registra tu pedido y te confirma la disponibilidad al instante.</p>
+        </div>
+      </div>
+
+      <div class="journey-step">
+        <div class="step-marker">
+          <div class="step-dot serif">③</div>
+        </div>
+        <div class="step-content">
+          <div class="step-tag">Paso 03</div>
+          <h3 class="step-title serif">Pesaje y Cotización</h3>
+          <p class="step-desc">Pesamos con exactitud cada rollo de tela y te enviamos la cotización detallada con el monto total, el costo de envío y los datos de pago.</p>
+        </div>
+      </div>
+
+      <div class="journey-step">
+        <div class="step-marker">
+          <div class="step-dot serif">④</div>
+        </div>
+        <div class="step-content">
+          <div class="step-tag">Paso 04</div>
+          <h3 class="step-title serif">Pago y Confirmación</h3>
+          <p class="step-desc">Realizas el pago por transferencia bancaria o Yape/Plin. Una vez confirmado, preparamos tu pedido y emitimos tu comprobante fiscal.</p>
+        </div>
+      </div>
+
+      <div class="journey-step">
+        <div class="step-marker">
+          <div class="step-dot serif">⑤</div>
+        </div>
+        <div class="step-content">
+          <div class="step-tag">Paso 05</div>
+          <h3 class="step-title serif">Entrega en tu Puerta</h3>
+          <p class="step-desc">Tu pedido llega a Lima con delivery a domicilio o te enviamos a provincia por agencia de confianza. Seguimiento en todo momento hasta la entrega final.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO SIMPLIFICADO -->
+<section id="proceso" style="padding-top: 0;">
+  <div class="steps-grid">
+    <div class="step-item fade-up">
+      <div class="step-number serif">1</div>
+      <div class="step-item-title">Carta de Colores</div>
+      <div class="step-item-desc">Solicita el catálogo de temporada</div>
+    </div>
+    <div class="step-item fade-up">
+      <div class="step-number serif">2</div>
+      <div class="step-item-title">Elige tus Telas</div>
+      <div class="step-item-desc">Selecciona tipo, color y cantidad</div>
+    </div>
+    <div class="step-item fade-up">
+      <div class="step-number serif">3</div>
+      <div class="step-item-title">Recibe Cotización</div>
+      <div class="step-item-desc">Precio exacto por kilo o rollo</div>
+    </div>
+    <div class="step-item fade-up">
+      <div class="step-number serif">4</div>
+      <div class="step-item-title">Realiza el Pago</div>
+      <div class="step-item-desc">Transferencia, Yape o Plin</div>
+    </div>
+    <div class="step-item fade-up">
+      <div class="step-number serif">5</div>
+      <div class="step-item-title">Recibe tu Pedido</div>
+      <div class="step-item-desc">Lima o provincias, con guía</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONFIANZA -->
+<section id="confianza">
+  <div class="trust-layout">
+    <div>
+      <div class="section-label">Empresa formal</div>
+      <h2 class="section-title serif">Tu negocio merece un <em>proveedor confiable</em></h2>
+      <div class="gold-divider"></div>
+      <p class="section-lead">
+        Somos una empresa peruana formalmente constituida, con RUC activo y años de experiencia en el sector textil. Trabajamos con transparencia y responsabilidad en cada transacción.
+      </p>
+      <div class="ruc-display">
+        <span class="ruc-label">RUC</span>
+        <span class="ruc-number">10074524953</span>
+      </div>
+    </div>
+    <div class="trust-badge-grid">
+      <div class="trust-badge">
+        <div class="trust-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="trust-badge-title">Empresa Registrada</div>
+        <div class="trust-badge-desc">RUC activo en SUNAT con actividad textil declarada</div>
+      </div>
+      <div class="trust-badge">
+        <div class="trust-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div class="trust-badge-title">Factura & Boleta</div>
+        <div class="trust-badge-desc">Emitimos comprobantes electrónicos para todos tus pedidos</div>
+      </div>
+      <div class="trust-badge">
+        <div class="trust-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4a2 2 0 012 2v6a2 2 0 01-2 2h-2M9 21l3-3-3-3"/></svg>
+        </div>
+        <div class="trust-badge-title">Guía de Remisión</div>
+        <div class="trust-badge-desc">Documentación de transporte legal incluida en cada envío</div>
+      </div>
+      <div class="trust-badge">
+        <div class="trust-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <div class="trust-badge-title">Calidad Garantizada</div>
+        <div class="trust-badge-desc">Producto revisado antes del envío. Peso exacto certificado</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COBERTURA -->
+<section id="cobertura">
+  <div class="section-label">Cobertura de envíos</div>
+  <h2 class="section-title serif">Llegamos a <em>todo el Perú</em></h2>
+  <div class="gold-divider"></div>
+
+  <div class="coverage-grid">
+    <div class="coverage-card fade-up">
+      <h3 class="coverage-title serif">Lima Metropolitana</h3>
+      <p class="coverage-desc">Entrega directa a domicilio con coordinación por WhatsApp</p>
+      <ul class="coverage-list">
+        <li>Lima Centro, Norte, Sur y Este</li>
+        <li>Callao y zonas industriales</li>
+        <li>Entrega en el mismo día o al día siguiente</li>
+        <li>Coordinación directa de horario</li>
+        <li>Seguimiento hasta la entrega</li>
+      </ul>
+    </div>
+    <div class="coverage-card fade-up">
+      <h3 class="coverage-title serif">Provincias del Perú</h3>
+      <p class="coverage-desc">Envíos a nivel nacional por agencias de confianza</p>
+      <ul class="coverage-list">
+        <li>Arequipa, Trujillo, Chiclayo</li>
+        <li>Piura, Cusco, Iquitos y más</li>
+        <li>Envío por agencia de transporte</li>
+        <li>Guía de remisión incluida</li>
+        <li>Tiempo estimado según destino</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section id="cta-final">
+  <div class="cta-content">
+    <div class="section-label" style="justify-content:center;">Empieza hoy</div>
+    <h2 class="cta-title serif">Haz tu pedido hoy y recibe <em>atención inmediata</em></h2>
+    <p class="cta-desc">
+      Nuestro equipo está listo para atenderte ahora mismo. Solicita tu carta de colores, cotiza tus telas y empieza a comprar al por mayor con la comodidad que tu negocio merece.
+    </p>
+    <a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20sobre%20sus%20telas." target="_blank" class="cta-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Cotizar por WhatsApp Ahora
+    </a>
+    <a href="tel:+51998361331" class="cta-secondary-link">o llámanos: +51 998 361 331</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">CV<span>·</span>Textil</div>
+      <div style="margin-top:0.5rem; font-size:0.72rem; color: var(--text-muted); letter-spacing:0.08em;">Venta Mayorista de Telas Online</div>
+    </div>
+    <div class="footer-info">
+      <div>📍 Lima, Perú</div>
+      <div>📞 <a href="tel:+51998361331">+51 998 361 331</a></div>
+      <div>🪪 RUC: 10074524953</div>
+    </div>
+    <div class="footer-legal">
+      <div style="margin-bottom:0.3rem;">Tela Wafler · Franela Reactiva 20/1</div>
+      <div>Lima Metropolitana · Provincias · Todo el Perú</div>
+      <div style="margin-top:0.5rem; font-size:0.65rem; opacity:0.5;">© 2025 CV Textil. Todos los derechos reservados.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/51998361331?text=Hola%2C%20quiero%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n%20sobre%20sus%20telas." target="_blank" class="wa-float" aria-label="Contactar por WhatsApp">
+  <div class="wa-pulse"></div>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  Cotizar ahora
+</a>
+
+<script>
+// NAV scroll effect
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Mobile menu
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// Intersection Observer for fade-up animations
+const fadeEls = document.querySelectorAll('.fade-up');
+const journeySteps = document.querySelectorAll('.journey-step');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+fadeEls.forEach(el => observer.observe(el));
+journeySteps.forEach(el => observer.observe(el));
+
+// Staggered delay for benefits grid
+document.querySelectorAll('.benefit-card').forEach((card, i) => {
+  card.style.transitionDelay = `${i * 0.07}s`;
+});
+
+// Smooth anchor scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// Hero parallax subtle
+window.addEventListener('scroll', () => {
+  const hero = document.getElementById('hero');
+  const scrolled = window.scrollY;
+  if (hero && scrolled < window.innerHeight) {
+    hero.querySelector('.hero-content').style.transform = `translateY(${scrolled * 0.15}px)`;
+  }
+});
+</script>
+</body>
+</html>
